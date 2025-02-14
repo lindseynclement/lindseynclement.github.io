@@ -1,0 +1,197 @@
+@import url('https://fonts.googleapis.com/css2?family=Nixie+One&display=swap');
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width:100%;
+    height: 100%;
+    background-color: #d9ccb8;
+    overflow-x: clip;
+}
+
+/** Navbar **/
+.navbar{
+    position: absolute;
+    top: 18px; 
+    right: 0; 
+    width: 600px; 
+    height: 20px; 
+    display: flex;
+    align-items:center;
+    justify-content:space-around;
+    padding:10px;
+  }
+
+.navbar-container{
+    box-sizing: border-box;
+    position: absolute;
+    left: 0%;
+    right: 4.36%;
+    top: -8.33%;
+    bottom: 0%;
+    border: 1px solid #000000;
+    border-radius: 30px;
+    display: flex;
+}
+
+.navbar-links{
+    font-family: 'Nixie One', cursive;
+    font-style: normal;
+    font-weight: 900;
+    font-size: 18px;
+    line-height: 14px;
+    color:black;
+    text-decoration: none;
+    border-radius: 5px;
+    text-align: center;
+    letter-spacing: -0.02em;
+    display: flex;
+    gap: 15px;
+    list-style: none;
+    white-space: nowrap;
+    padding-right: 15px;
+    padding-left: 15px;
+    margin-top: 8px;
+}
+
+/** Home Page **/
+.intro-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    justify-content: center; 
+    text-align: center;
+    width: 372px;
+    margin: auto; /* ✅ Center it horizontally */
+    max-width:90%;
+    position: relative; 
+    gap: 5px; 
+    margin-top:180px;
+}
+
+
+.web-design, .location {
+    font-family: 'Nokora', sans-serif;
+    font-weight: 300;
+    font-size: 30px;
+    line-height: 20px;
+    letter-spacing: 0.15em;
+    color: black;
+    width: 100%;
+    white-space: nowrap;
+}
+
+.name {
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    gap:0px;
+}
+
+.location {
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    gap:0px;
+}
+
+
+.lindsey, .clement{
+    font-family: 'Pontano Sans', sans-serif;
+    font-size: 80px;
+    line-height: 10px;
+    letter-spacing: 0.10em;
+    color: black;
+}
+
+.lindsey{
+    font-weight: 600;
+}
+
+.clement{
+    font-weight: 300;
+}
+
+/** Images **/
+.pua-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.pua-1{
+    width:120vw;
+    height: 100vw;
+    object-position: top;
+    object-fit: contain;
+    margin: top -50px;
+    transform: translateY(-150px);
+}
+
+.pua-2 {
+    width: 120vw; /* ✅ Extend beyond screen width */
+    height: 100vw; /* ✅ Adjust height proportionally */
+    object-fit: contain; /* ✅ Maintain aspect ratio */
+    object-position: top left; /* ✅ Align image to top-left */
+    position: absolute; /* ✅ Ensure precise placement */
+    top: 0;
+    left: 0; 
+    transform: translate(-60vw, -40vh) rotate(-5deg);
+}
+
+/** About Me **/
+.about-me-boxes{
+    position: relative;
+    width:100%;
+    height:auto;
+    display:flex;
+    justify-content: space-between; 
+    align-items: center;
+}
+
+.left-side{
+    width: 41.8vw;
+    overflow: hidden;
+    white-space: nowrap;
+    position: absolute;
+    left: 0%;
+    top: 50%; /* ✅ Keeps it vertically centered */
+    transform: translateY(94%);
+}
+
+.right-side {
+    width: 45vw; /* ✅ Keeps width responsive */
+    overflow: hidden;
+    white-space: nowrap;
+    position: absolute; /* ✅ Ensures it stays inside a specific area */
+    top: 50%; /* ✅ Positions it vertically */
+    right: 0vw; /* ✅ Positions it near the right side */
+    transform: translateY(130%); /* ✅ Keeps it centered in its section */
+}
+
+/** Recent Work **/
+.recent-work {
+    width:100vw;
+    transform: translateY(10%);
+}
+
+@media (max-width: 500px) { /* ✅ Adjust this value based on when you want it to disappear */
+    .pua-1 {
+        display: none; 
+    }
+
+    .pua-2 {
+        display: none; 
+    }
+    
+    .left-side {
+        display: none; /* ✅ Hides the left element */
+    }
+
+    .right-side {
+        width: 100vw; /* ✅ Makes the right element take the full width */
+        max-width: none; /* ✅ Prevents width restrictions */
+        transform: translateY(50%); /* ✅ Centers it properly */
+    }
+}

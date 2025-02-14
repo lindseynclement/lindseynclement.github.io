@@ -1,7 +1,13 @@
+import './global.css';
+import Navbar from './components/Navbar';
+import HomePage from './components/HomePage';
+import RecentWork from './components/RecentWork';
+
 export default function Home() {
   return (
-    <main>
-      <div>Next.js on GitHub Pages</div>
+    <main className="home-page">
+      <Navbar />
+      <HomePage />
     </main>
   );
 }
