@@ -12,7 +12,7 @@ const HomePage = () => {
                 <h3 className="location">Based on O'ahu, Hawai'i</h3>
             </div>
 
-            <div className="pua-box">
+            <div className="">
                 <img src="/landing-img/puakenikeni2.png" alt="pua2" className="pua-2" />
             </div>
             <div className="pua-box">

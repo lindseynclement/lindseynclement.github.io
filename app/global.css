@@ -12,7 +12,7 @@ html, body {
 /** Navbar **/
 .navbar{
     position: absolute;
-    top: 18px; 
+    top: 25px; 
     right: 0; 
     width: 600px; 
     height: 20px; 
@@ -52,9 +52,19 @@ html, body {
     padding-right: 15px;
     padding-left: 15px;
     margin-top: 8px;
+    align-items: center;
+    justify-content: center;
+
 }
 
 /** Home Page **/
+.home-page{
+    height: 130vh;
+    width: 100vw;
+    overflow-x: clip;
+    overflow-y: hidden;
+}
+
 .intro-box {
     display: flex;
     flex-direction: column;
@@ -66,7 +76,7 @@ html, body {
     max-width:90%;
     position: relative; 
     gap: 5px; 
-    margin-top:180px;
+    margin-top:150px;
 }
 
 
@@ -126,7 +136,8 @@ html, body {
     object-position: top;
     object-fit: contain;
     margin: top -50px;
-    transform: translateY(-150px);
+    transform: translateY(-170px);
+    margin-bottom: 0px;
 }
 
 .pua-2 {
