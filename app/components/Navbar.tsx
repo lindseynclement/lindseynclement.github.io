@@ -1,5 +1,7 @@
 'use client';
+import Link from 'next/link';
 import { useState } from 'react';
+import "../global.css";
 
 
 const Navbar = () => {
@@ -8,11 +10,11 @@ const Navbar = () => {
         <header className="navbar">
             <div className="navbar-container">
                 <ul className="navbar-links">
-                    <li><a href="/" className="navbar-links">Home</a></li>
-                    <li><a href="/about-me" className="navbar-links">About Me</a></li>
-                    <li><a href="/mywork" className="navbar-links">My Work</a></li>
-                    <li><a href="/services" className="navbar-links">Services</a></li>
-                    <li><a href="/contact" className="navbar-links">Contact</a></li>
+                    <Link href="/" className="navbar-links">Home</Link>
+                    <Link href="/about-me" className="navbar-links">About Me</Link>
+                    <Link href="/mywork" className="navbar-links">My Work</Link>
+                    <Link href="/services" className="navbar-links">Services</Link>
+                    <Link href="/contact" className="navbar-links">Contact</Link>
                 </ul>
             </div>
             <div className="hamburger-menu" onClick={() => setMenuOpen(!menuOpen)}>
