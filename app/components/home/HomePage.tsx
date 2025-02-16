@@ -1,8 +1,9 @@
 'use client';
+import "./home-page.css"
 
 const HomePage = () => {
     return (
-        <div>
+        <div className="home-page">
             <div className="intro-box">
                 <h3 className="web-design">Web Designer</h3>
                 <div className="name">
