@@ -1,0 +1,56 @@
+.html, body{
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    height: auto;
+    overflow: hidden;
+    white-space: nowrap;
+}
+.about-me{
+    display: flex;
+    flex-direction: row;
+    width: 100vw;
+    height: 118vh;
+    overflow: hidden;
+    position: relative;
+}
+
+.left-side{
+    width: 53vh;
+    height:100vh;
+    left:0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+}
+
+.headshot{
+    width: 70%; /* ✅ Adjust size */
+    max-width: 440px; /* ✅ Prevents it from becoming too large */
+    z-index: 1;
+    transform: translate(25%, -5%);
+}
+
+.right-side{
+    width: 50vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: absolute;
+    padding: 50px;
+    transform: translate(42%, 8%);
+    margin-left:330px;
+}
+
+.lei1{
+    position: absolute;
+    bottom: 0;
+    left:0;
+    width: 140vw;
+    max-height: 100vh;
+    object-fit: cover;
+    z-index: 10;
+    rotate: 11deg;
+    transform:translate(-10%, 60%)
+}

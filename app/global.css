@@ -14,8 +14,8 @@ html, body {
     position: absolute;
     top: 25px; 
     right: 0; 
-    width: 600px; 
-    height: 20px; 
+    width: 650px; 
+    height: 32px; 
     display: flex;
     align-items:center;
     justify-content:space-around;
@@ -38,7 +38,7 @@ html, body {
     font-family: 'Nixie One', cursive;
     font-style: normal;
     font-weight: 900;
-    font-size: 18px;
+    font-size: 21px;
     line-height: 14px;
     color:black;
     text-decoration: none;
@@ -50,136 +50,31 @@ html, body {
     list-style: none;
     white-space: nowrap;
     padding-right: 15px;
-    padding-left: 15px;
-    margin-top: 8px;
-    align-items: center;
-    justify-content: center;
-
+    padding-left: 14px;
+    margin-top: 10px;
 }
 
-/** Home Page **/
-.home-page{
-    height: 130vh;
-    width: 100vw;
-    overflow-x: clip;
-    overflow-y: hidden;
+.navbar a:hover {
+    color: white;
 }
 
-.intro-box {
-    display: flex;
+.hamburger-menu {
+    display: none; /* ✅ Hide by default */
+    cursor: pointer;
     flex-direction: column;
-    align-items: center; 
-    justify-content: center; 
-    text-align: center;
-    width: 372px;
-    margin: auto; /* ✅ Center it horizontally */
-    max-width:90%;
-    position: relative; 
-    gap: 5px; 
-    margin-top:150px;
-}
-
-
-.web-design, .location {
-    font-family: 'Nokora', sans-serif;
-    font-weight: 300;
-    font-size: 30px;
-    line-height: 20px;
-    letter-spacing: 0.15em;
-    color: black;
-    width: 100%;
-    white-space: nowrap;
-}
-
-.name {
-    display:flex;
-    flex-direction: column;
-    align-items: center;
-    gap:0px;
-}
-
-.location {
-    display:flex;
-    flex-direction: column;
-    align-items: center;
-    gap:0px;
-}
-
-
-.lindsey, .clement{
-    font-family: 'Pontano Sans', sans-serif;
-    font-size: 80px;
-    line-height: 10px;
-    letter-spacing: 0.10em;
-    color: black;
-}
-
-.lindsey{
-    font-weight: 600;
-}
-
-.clement{
-    font-weight: 300;
-}
-
-/** Images **/
-.pua-box{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-}
-
-.pua-1{
-    width:120vw;
-    height: 100vw;
-    object-position: top;
-    object-fit: contain;
-    margin: top -50px;
-    transform: translateY(-170px);
-    margin-bottom: 0px;
-}
-
-.pua-2 {
-    width: 120vw; /* ✅ Extend beyond screen width */
-    height: 100vw; /* ✅ Adjust height proportionally */
-    object-fit: contain; /* ✅ Maintain aspect ratio */
-    object-position: top left; /* ✅ Align image to top-left */
-    position: absolute; /* ✅ Ensure precise placement */
-    top: 0;
-    left: 0; 
-    transform: translate(-60vw, -40vh) rotate(-5deg);
-}
-
-/** About Me **/
-.about-me-boxes{
-    position: relative;
-    width:100%;
-    height:auto;
-    display:flex;
-    justify-content: space-between; 
-    align-items: center;
-}
-
-.left-side{
-    width: 41.8vw;
-    overflow: hidden;
-    white-space: nowrap;
+    gap: 5px;
     position: absolute;
-    left: 0%;
-    top: 50%; /* ✅ Keeps it vertically centered */
-    transform: translateY(94%);
+    top: 20px;
+    right: 20px;
 }
 
-.right-side {
-    width: 45vw; /* ✅ Keeps width responsive */
-    overflow: hidden;
-    white-space: nowrap;
-    position: absolute; /* ✅ Ensures it stays inside a specific area */
-    top: 50%; /* ✅ Positions it vertically */
-    right: 0vw; /* ✅ Positions it near the right side */
-    transform: translateY(130%); /* ✅ Keeps it centered in its section */
+.hamburger-menu div {
+    width: 30px;
+    height: 3px;
+    background-color: black;
+    transition: 0.3s;
 }
+
 
 /** Recent Work **/
 .recent-work {
@@ -195,14 +90,56 @@ html, body {
     .pua-2 {
         display: none; 
     }
-    
-    .left-side {
-        display: none; /* ✅ Hides the left element */
+
+    .navbar {
+        display: none; /* ✅ Hide regular navbar */
     }
 
-    .right-side {
-        width: 100vw; /* ✅ Makes the right element take the full width */
-        max-width: none; /* ✅ Prevents width restrictions */
-        transform: translateY(50%); /* ✅ Centers it properly */
+    .hamburger-menu {
+        display: flex; /* ✅ Show hamburger menu */
+        flex-direction: column;
+        gap: 5px;
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        cursor: pointer;
+    }
+
+    .hamburger-menu div {
+        width: 35px;
+        height: 5px;
+        background-color: black;
+        transition: 0.3s;
+    }
+
+    .mobile-nav {
+        display: none;
+        position: absolute;
+        top: 60px;
+        right: 20px;
+        background-color: white;
+        box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+        flex-direction: column;
+        align-items: center;
+        padding: 10px;
+        width: 200px;
+        border: 1px solid black;
+        border-radius: 10px;
+    }
+
+    .mobile-nav.show {
+        display: flex; /* ✅ Show menu when active */
+    }
+
+    .mobile-nav a {
+        text-decoration: none;
+        color: black;
+        padding: 10px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .mobile-nav a:hover {
+        background-color: #ddd;
     }
 }
