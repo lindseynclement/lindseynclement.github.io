@@ -12,7 +12,7 @@ const Navbar = () => {
                 <ul className="navbar-links">
                     <Link href="/" className="navbar-links">Home</Link>
                     <Link href="/about-me" className="navbar-links">About Me</Link>
-                    <Link href="/mywork" className="navbar-links">My Work</Link>
+                    <Link href="/recent-work" className="navbar-links">My Work</Link>
                     <Link href="/services" className="navbar-links">Services</Link>
                     <Link href="/contact" className="navbar-links">Contact</Link>
                 </ul>

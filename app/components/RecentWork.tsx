@@ -2,9 +2,13 @@
 
 const RecentWork = () => {
     return (
-        <div className="recent-work">
-            <img src="/landing-img/recentWork.svg" alt="recent-work" className="recent-work" />
+        <div>
+            <img src="/landing-img/recent-work-rectangle.png" alt="recent-work-rectangle" className="recent-work-rectangle" />
+            <img src="/landing-img/recent-work-text.svg" alt="recent-work-text" className="recent-work-text" />
+            <img src="/landing-img/recent-work-lei.svg" alt="recent-work-lei" className="recent-work-lei" />
+
         </div>
+
       );
     };
 export default RecentWork;
