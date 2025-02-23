@@ -1,10 +1,8 @@
 .html, body{
-    margin: 0;
-    padding: 0;
+    position: relative;
     width: 100vw;
-    height: auto;
+    height: 100vh;
     overflow: hidden;
-    white-space: nowrap;
 }
 .about-me{
     display: flex;
@@ -29,28 +27,44 @@
     width: 70%; /* ✅ Adjust size */
     max-width: 440px; /* ✅ Prevents it from becoming too large */
     z-index: 1;
-    transform: translate(25%, -5%);
+    transform: translate(30%, 31%);
+    position: absolute;
 }
 
-.right-side{
-    width: 50vw;
+.right-side {
+    width:58.3vw;
     display: flex;
     flex-direction: column;
     justify-content: center;
     position: absolute;
     padding: 50px;
-    transform: translate(42%, 8%);
-    margin-left:330px;
+    transform: translate(9%, -10%);
+    bottom:0;
+    right:0;
 }
 
+
 .lei1{
-    position: absolute;
+    position: relative;
     bottom: 0;
     left:0;
-    width: 140vw;
+    width: 132vw;
     max-height: 100vh;
     object-fit: cover;
     z-index: 10;
-    rotate: 11deg;
-    transform:translate(-10%, 60%)
+    rotate: 12.1deg;
+    transform:translate(-9%, 35.8%)
 }
+
+
+/**.lei1{
+    position: absolute;
+    bottom: 0;
+    left:0;
+    width: 132vw;
+    max-height: 100vh;
+    object-fit: cover;
+    z-index: 10;
+    rotate: 12.3deg;
+    transform:translate(-12%, 45.5%)
+}**/
