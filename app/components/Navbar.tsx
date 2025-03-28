@@ -9,7 +9,7 @@ const Navbar = () => {
     return (
         <header className="navbar">
             <div className="navbar-container">
-                <ul className="navbar-links">
+                <ul className={`navbar-links ${menuOpen ? "open" : ""}`}>
                     <Link href="/" className="navbar-links">Home</Link>
                     <Link href="/about-me" className="navbar-links">About Me</Link>
                     <Link href="/mywork" className="navbar-links">My Work</Link>

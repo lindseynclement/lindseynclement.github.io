@@ -3,27 +3,27 @@
 html, body {
     margin: 0;
     padding: 0;
-    width:100%;
+    width: 100%;
     height: 100%;
     background-color: #d9ccb8;
     overflow-x: clip;
 }
 
 /** Navbar **/
-.navbar{
+.navbar {
     position: absolute;
-    top: 25px; 
-    right: 0; 
-    width: 650px; 
-    height: 32px; 
+    top: 25px;
+    right: 0;
+    width: 650px;
+    height: 32px;
     display: flex;
-    align-items:center;
-    justify-content:space-around;
-    padding:10px;
-    z-index:1;
-  }
+    align-items: center;
+    justify-content: space-around;
+    padding: 10px;
+    z-index: 1;
+}
 
-.navbar-container{
+.navbar-container {
     box-sizing: border-box;
     position: absolute;
     left: 0%;
@@ -35,13 +35,13 @@ html, body {
     display: flex;
 }
 
-.navbar-links{
+.navbar-links {
     font-family: 'Nixie One', cursive;
     font-style: normal;
     font-weight: 900;
     font-size: 21px;
     line-height: 14px;
-    color:black;
+    color: black;
     text-decoration: none;
     border-radius: 5px;
     text-align: center;
@@ -76,34 +76,24 @@ html, body {
     transition: 0.3s;
 }
 
-
-/** Recent Work **/
-.recent-work {
-    width:100vw;
-    transform: translateY(10%);
-}
-
-@media (max-width: 500px) { /* ✅ Adjust this value based on when you want it to disappear */
-    .pua-1 {
-        display: none; 
-    }
-
-    .pua-2 {
-        display: none; 
+/** Responsive Design **/
+@media (max-width: 669px) {
+    .pua-1, .pua-2 {
+        display: none; /* ✅ Hide on small screens */
     }
 
     .navbar {
-        display: none; /* ✅ Hide regular navbar */
+        display: none; /* ✅ Hide navbar */
     }
 
     .hamburger-menu {
         display: flex; /* ✅ Show hamburger menu */
         flex-direction: column;
         gap: 5px;
+        cursor: pointer;
         position: absolute;
         top: 20px;
         right: 20px;
-        cursor: pointer;
     }
 
     .hamburger-menu div {
@@ -113,34 +103,38 @@ html, body {
         transition: 0.3s;
     }
 
-    .mobile-nav {
+    .navbar-links {
         display: none;
+        flex-direction: column;
         position: absolute;
         top: 60px;
         right: 20px;
         background-color: white;
         box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
-        flex-direction: column;
-        align-items: center;
         padding: 10px;
         width: 200px;
         border: 1px solid black;
         border-radius: 10px;
     }
 
-    .mobile-nav.show {
+    .navbar-links.open {
         display: flex; /* ✅ Show menu when active */
     }
 
-    .mobile-nav a {
+    .navbar-links a {
         text-decoration: none;
         color: black;
         padding: 10px;
-        width: 100%;
         text-align: center;
     }
 
-    .mobile-nav a:hover {
+    .navbar-links a:hover {
         background-color: #ddd;
     }
+}
+
+/** Recent Work **/
+.recent-work {
+    width: 100vw;
+    transform: translateY(10%);
 }
