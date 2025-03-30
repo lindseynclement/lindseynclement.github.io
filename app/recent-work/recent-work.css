@@ -7,7 +7,7 @@
     align-items: center;
 }
 
-.recent-work-text{
+/**.recent-work-text{
     width:65vw;
     height:65vh;
     display: flex;
@@ -17,17 +17,36 @@
     transform: translate(-50%, -67%);
     top:50%;
     left:50%;
-}
+}**/
+
+.recent-work-text {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -68%);
+    width: 900px;
+    height: auto;
+  }
+  
+  /* Responsive shift on smaller screens */
+  /*@media (max-width: 1300px) {
+    .recent-work-text {
+      width: 65vw;
+      transform: translate(-50%, -67%);
+    }
+  }*/
+  
 
 .recent-work-lei{
     z-index: 5;
     width:100vw;
     height:45vw;
     display:flex;
-    position:absolute;
+    position:fixed;
     justify-content: center;
     align-items: center;
     transform: translate(-50%, -40%);
     top:50%;
     left:50%;
+    z-index: 0;
 }
