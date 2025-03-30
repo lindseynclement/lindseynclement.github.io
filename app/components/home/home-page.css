@@ -71,15 +71,21 @@
     flex-wrap: wrap;
 }
 
-.pua-1{
-    width:122vw;
-    height: 100vw;
-    object-position: top;
-    object-fit: contain;
-    margin: top -50px;
-    transform: translate(-140px,-210px);
-    rotate: 3deg;
+.intro-pua-wrapper {
+    position: relative;
 }
+
+.pua-1 {
+    position: fixed;
+    top: 100%;
+    margin-top: 60px;
+    width: 122vw;
+    height: 100vw;
+    object-fit: contain;
+    object-position: top;
+    transform: translateX(-140px) translateY(-400px) rotate(3deg);
+}
+
 
 .pua-2 {
     width: 120vw;
