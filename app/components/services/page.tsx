@@ -3,9 +3,9 @@ import './services.css';
 import Navbar from '../components/Navbar';
 import Services from '../components/Services';
 
-export default function RecentWorkPage() {
+export default function Services() {
     return (
-      <main className="recent-work-page">
+      <main className="services-page">
         <Navbar />
         <Services/>
       </main>
