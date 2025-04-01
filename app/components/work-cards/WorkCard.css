@@ -57,14 +57,14 @@
   }
 }
 
-@media (max-width: 1000px) {
+@media (min-width: 1001px) and (max-width: 1200px) {
   .work-card-grid {
     grid-template-columns: repeat(2, 1fr); /* 2 columns on tablets */
     transform: translateY(200px);
   }
 }
 
-@media (max-width: 880px) {
+@media (min-width: 641px) and (max-width: 880px) {
   .work-card-grid {
     grid-template-columns: repeat(2, 1fr); /* 2 columns on tablets */
     transform: translateY(150px);
