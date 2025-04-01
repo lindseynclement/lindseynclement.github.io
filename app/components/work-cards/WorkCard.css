@@ -57,10 +57,10 @@
   }
 }
 
-@media (max-width: 100px) {
+@media (max-width: 1000px) {
   .work-card-grid {
     grid-template-columns: repeat(2, 1fr); /* 2 columns on tablets */
-    transform: translateY(180px);
+    transform: translateY(200px);
   }
 }
 
