@@ -1,12 +1,10 @@
 'use client';
-import WorkCard from "./WorkCard";
+import WorkCard from "./work-cards/WorkCard";
 
 const RecentWork = () => {
     return (
-        <div>
-            <img src="/landing-img/recent-work-rectangle.png" alt="recent-work-rectangle" className="recent-work-rectangle" />
-            <img src="/landing-img/recent-work-text.svg" alt="recent-work-text" className="recent-work-text" />
-            <img src="/landing-img/recent-work-lei.svg" alt="recent-work-lei" className="recent-work-lei" />
+        <div className="recent-work-container">
+            <img src="/landing-img/recentWork.svg" alt="" className="recent-work" />
 
             <section className="recent-work-section">
                 <div className="work-card-grid">

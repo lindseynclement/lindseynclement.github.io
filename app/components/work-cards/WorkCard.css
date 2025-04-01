@@ -3,7 +3,9 @@
   grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
   gap: 40px;
   justify-items: center;
-  transform: translateY(250px);
+  transform: translateY(300px);
+  z-index: 2;
+  position: relative;
 }
 
 .work-card {
@@ -40,15 +42,39 @@
   margin-top: 5px;
 }
 
-@media (max-width: 600px) {
+@media (min-width: 1601px) {
   .work-card-grid {
-    grid-template-columns: repeat(2, 1fr); /* 2 columns on tablets */
+    grid-template-columns: repeat(3, 1fr);
+    transform: translateY(360px);
   }
 }
 
-@media (max-width: 600px) {
+/* 🖥️ XL: 1201px to 1600px */
+@media (min-width: 1201px) and (max-width: 1600px) {
+  .work-card-grid {
+    grid-template-columns: repeat(3, 1fr);
+    transform: translateY(240px);
+  }
+}
+
+@media (max-width: 100px) {
+  .work-card-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 columns on tablets */
+    transform: translateY(180px);
+  }
+}
+
+@media (max-width: 880px) {
+  .work-card-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 columns on tablets */
+    transform: translateY(150px);
+  }
+}
+
+@media (max-width: 640px) {
   .work-card-grid {
     grid-template-columns: 1fr; /* Stack cards vertically on mobile */
+    transform: translateY(120px);
   }
 }
 
