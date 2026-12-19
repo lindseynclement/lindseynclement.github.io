@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--
+=====================================================================
+HOW TO EDIT THIS FILE
+=====================================================================
+- Search (Ctrl/Cmd + F) for the word EDIT to jump to every place you can change.
+- YOUR PHOTO: save your picture as profile.jpg and upload it to the same
+  GitHub folder as this file. It appears in the hero automatically.
+  If you use a different name or a PNG, change the src (search EDIT PHOTO).
+- PROJECT CARDS: look for the comments labeled EDIT PROJECT 1 through EDIT PROJECT 4.
+  Each card has a title, skill tags, and three lines (Problem, Built, Shows).
+- PROJECT LINKS: only Project 3 (Car City) has a View project link.
+  To add one to another card, copy the View project line from Project 3
+  and paste it just after that card's list of Problem, Built, Shows lines.
+- PROJECT IMAGES: put dashboard.png, study-guide.png, car-city.png, and tanai.png
+  in the same GitHub folder as this file. Each one appears at the top of its
+  card, cropped to 16:10. If a file is missing, that card simply shows no image.
+  To use a different filename, change the src in that card (search EDIT PROJECT).
+- COLORS: all five colors are listed at the top of the style section below.
+- Everything is in this one file. No fonts or libraries to upload.
+=====================================================================
+-->
+<title>Lindsey Crabbe | Data and AI Tools for Small Organizations</title>
+<meta name="description" content="Portfolio of Lindsey Crabbe, a Computer Science student building dashboards, automations, and practical AI-assisted tools for small organizations.">
+<style>
+:root{
+  --cream:#F3EDE3;
+  --sage:#A3B5B0;
+  --olive:#A79A5B;
+  --brown:#54371F;
+  --card:#FFFDF8;
+  --serif:Georgia,"Times New Roman",Times,serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --pad:max(1.25rem,calc((100% - 1100px) / 2));
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--brown);font-family:var(--sans);font-size:1.125rem;line-height:1.65}
+a{color:var(--brown);text-decoration-thickness:2px;text-underline-offset:3px;text-decoration-color:var(--olive)}
+a:hover{text-decoration-color:var(--brown)}
+a:focus-visible{outline:3px solid var(--brown);outline-offset:3px;border-radius:2px}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.15;margin:0 0 .6rem;letter-spacing:-.01em}
+h1{font-size:clamp(2.8rem,7vw,4.6rem);letter-spacing:-.025em;margin-bottom:.8rem}
+h2{font-size:clamp(1.8rem,4vw,2.4rem);margin-bottom:2rem}
+h2::after{content:"";display:block;width:56px;height:4px;background:var(--olive);border-radius:2px;margin-top:.7rem}
+h3{font-size:1.3rem}
+p{margin:0 0 1rem}
+.skip{position:absolute;left:-999px;top:0;background:var(--card);padding:.6rem 1rem}
+.skip:focus{left:0;z-index:10}
+
+section,header{padding:4.5rem var(--pad)}
+section{border-top:1px solid var(--sage)}
+header{padding-top:1.5rem;padding-bottom:4rem}
+
+.btn{display:inline-block;padding:.6rem 1.2rem;border:2px solid var(--brown);border-radius:4px;font-weight:600;font-size:1rem;text-decoration:none;color:var(--brown)}
+.btn.fill{background:var(--brown);color:var(--cream)}
+.btn:hover,.btn:focus-visible{background:var(--card);border-color:var(--olive)}
+.btn.fill:hover,.btn.fill:focus-visible{background:var(--cream);color:var(--brown);border-color:var(--olive)}
+
+/* Hero */
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:3.5rem}
+.logo{font-family:var(--serif);font-weight:700;line-height:1.1;text-decoration:none}
+.nav ul{display:flex;gap:1.6rem;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none}
+.nav ul a:hover{text-decoration:underline;text-decoration-color:var(--olive)}
+.hero{display:grid;grid-template-columns:1fr auto;gap:3rem;align-items:center}
+.role{font-weight:700;font-size:1.2rem;margin-bottom:1rem}
+.headline{font-family:var(--serif);font-size:1.45rem;line-height:1.4;max-width:32ch;margin-bottom:1rem}
+.intro{max-width:60ch}
+.cta{margin:1.6rem 0 1.2rem}
+.social{display:flex;gap:1.4rem;list-style:none;padding:0;margin:0;font-weight:600}
+.portrait{position:relative;margin:0;width:200px;aspect-ratio:4/5;background:var(--sage);border-radius:8px;overflow:hidden}
+.portrait .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:.8rem;font-family:var(--serif);font-weight:700;font-size:.95rem;line-height:1.3}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+/* Projects */
+.grid{display:grid;gap:1.75rem;grid-template-columns:repeat(2,1fr)}
+.project{background:var(--card);border:1px solid var(--sage);border-radius:12px;padding:1.75rem;display:flex;flex-direction:column;overflow:hidden;transition:transform .2s ease,border-color .2s ease}
+.shot{display:none;margin:-1.75rem -1.75rem 1.4rem;aspect-ratio:16/10;border-radius:11px 11px 0 0;overflow:hidden;background:var(--sage)}
+.shot.on{display:block}
+.shot img{display:block;width:100%;height:100%;object-fit:cover}
+.project:hover,.project:focus-within{transform:translateY(-3px);border-color:var(--olive)}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;padding:0;margin:0 0 1rem;list-style:none}
+.tags li{border:2px solid var(--olive);font-size:.9rem;font-weight:600;padding:.05rem .65rem;border-radius:4px}
+.project dl{margin:0 0 1rem}
+.project dt{font-weight:700;font-family:var(--serif);margin-top:.8rem}
+.project dd{margin:0}
+.project .view{margin-top:auto;font-weight:700}
+
+/* Teaching and community */
+.callout{background:var(--sage);border-top:0}
+.callout h2::after{background:var(--brown)}
+.entries{display:grid;gap:1.75rem;grid-template-columns:repeat(2,1fr);align-items:start}
+.entry{background:var(--card);border-radius:12px;padding:1.5rem 1.75rem}
+.entry h3{margin-bottom:.3rem}
+.entry .meta{font-weight:600;margin-bottom:.6rem}
+.entry p:last-child{margin-bottom:0}
+.callout + section{border-top:0}
+
+/* Experience */
+.job{padding:.2rem 0 .2rem 1.3rem;border-left:3px solid var(--sage);margin-bottom:1.6rem}
+.job .meta{font-weight:600;margin-bottom:.4rem}
+.job p{margin:0;max-width:75ch}
+.edu{margin-top:2.4rem}
+.edu h3{margin-bottom:.4rem}
+.edu p{max-width:75ch}
+
+/* Skills and badges */
+.cols{display:grid;gap:1.75rem;grid-template-columns:repeat(2,1fr)}
+.cols>div{background:var(--card);border:1px solid var(--sage);padding:1.5rem 1.75rem;border-radius:12px}
+.cols p{margin:0}
+.badge{display:flex;gap:1.2rem;align-items:center}
+.seal{flex:none;width:64px;height:64px;border-radius:50%;background:var(--sage);border:4px double var(--brown);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-weight:700;font-size:1.4rem}
+
+footer{background:var(--brown);color:var(--cream);padding:2.4rem var(--pad);text-align:center}
+footer a{color:var(--cream);text-decoration-color:var(--sage)}
+footer a:focus-visible{outline-color:var(--cream)}
+footer p{margin:0}
+
+@media (max-width:820px){
+  .hero{grid-template-columns:1fr}
+  .portrait{width:180px}
+  .nav ul{display:none}
+}
+@media (max-width:700px){
+  .grid,.entries,.cols{grid-template-columns:1fr}
+  section{padding-top:3rem;padding-bottom:3rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.project{transition:none}.project:hover{transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#projects">Skip to projects</a>
+
+<header id="top">
+  <nav class="nav" aria-label="Main">
+    <a class="logo" href="#top">Lindsey<br>Crabbe</a>
+    <ul>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn fill" href="mailto:lnclement05@gmail.com">Let’s Work Together</a>
+  </nav>
+
+  <div class="hero">
+    <div>
+      <!-- EDIT HERO: name, role, headline, and intro paragraph -->
+      <h1>Lindsey Crabbe</h1>
+      <p class="role">Computer Science Student</p>
+      <p class="headline">I build practical data and AI tools for small organizations.</p>
+      <p class="intro">I’m studying Computer Science at Oregon State University Ecampus, graduating in May 2027 with a minor in Entrepreneurship and Innovation. I build dashboards, automations, and AI-assisted tools, and I’ve taught technology and worked with nonprofit and community organizations along the way.</p>
+      <div class="cta"><a class="btn" href="#projects">View My Work</a></div>
+      <!-- EDIT LINKS: GitHub and LinkedIn -->
+      <ul class="social">
+        <li><a href="https://github.com/lindseynclement">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/lindseyncrabbe/">LinkedIn</a></li>
+      </ul>
+    </div>
+    <!-- EDIT PHOTO: upload your picture as profile.jpg next to this file. Change the alt text if you like. -->
+    <figure class="portrait">
+      <div class="ph">Your photo here<br>(profile.jpg)</div>
+      <img src="profile.jpg" alt="Portrait of Lindsey Crabbe" onerror="this.remove()">
+    </figure>
+  </div>
+</header>
+
+<main>
+<section id="projects" aria-labelledby="projects-h">
+  <h2 id="projects-h">Selected Projects</h2>
+  <div class="grid">
+
+    <!-- EDIT PROJECT 1: change title, tags, and the Problem, Built, Shows lines -->
+    <article class="project">
+      <figure class="shot"><img src="dashboard.png" alt="Home Services KPI Dashboard showing job profitability metrics and charts" onload="this.parentNode.classList.add('on')"></figure>
+      <h3>Home Services KPI Dashboard</h3>
+      <ul class="tags"><li>SQL</li><li>Tableau</li><li>Data Cleaning</li></ul>
+      <dl>
+        <dt>Problem</dt><dd>A home-services business needed to see which jobs actually made money, but the underlying data was messy.</dd>
+        <dt>Built</dt><dd>A KPI dashboard with a documented data-cleaning and validation log, recreated publicly with sample data to protect client confidentiality.</dd>
+        <dt>Shows</dt><dd>Reporting and data-quality work that other people can trust and act on.</dd>
+      </dl>
+    </article>
+
+    <!-- EDIT PROJECT 2: change title, tags, and the Problem, Built, Shows lines -->
+    <article class="project">
+      <figure class="shot"><img src="study-guide.png" alt="Exam study-guide website with flashcards, matching games, and a problem lab" onload="this.parentNode.classList.add('on')"></figure>
+      <h3>Exam Study-Guide Website</h3>
+      <ul class="tags"><li>AI-Assisted Build</li><li>Web App</li></ul>
+      <dl>
+        <dt>Problem</dt><dd>Two days before a cumulative exam on unfamiliar material, with no formulas provided on the test.</dd>
+        <dt>Built</dt><dd>Directed an AI assistant to build a study site with plain-English flashcards, matching games, and a quantitative problem lab, then updated it the same day the professor clarified the exam format.</dd>
+        <dt>Shows</dt><dd>Using AI to get something real done under a deadline, with human direction and checking at every step.</dd>
+      </dl>
+    </article>
+
+    <!-- EDIT PROJECT 3: change title, tags, the Problem, Built, Shows lines, and the link -->
+    <article class="project">
+      <figure class="shot"><img src="car-city.png" alt="Car City Database web app showing dealership inventory records" onload="this.parentNode.classList.add('on')"></figure>
+      <h3>Car City Database</h3>
+      <ul class="tags"><li>Databases</li><li>Full-Stack Web App</li></ul>
+      <dl>
+        <dt>Problem</dt><dd>A car dealership needed a reliable way to manage vehicle inventory.</dd>
+        <dt>Built</dt><dd>A full-stack dealership system for managing customers, employees, cars, car models, repairs, and transactions, with add/edit/delete records, built with Node.js, Handlebars, and SQL. The linked repo includes screenshots and a user guide for every page.</dd>
+        <dt>Shows</dt><dd>Designing the data layer behind a usable internal tool.</dd>
+      </dl>
+      <!-- EDIT PROJECT 3 LINK: change the URL here if the repo moves -->
+      <a class="view" href="https://github.com/lindseynclement/Car-City-Database">View project</a>
+    </article>
+
+    <!-- EDIT PROJECT 4: change title, tags, and the Problem, Built, Shows lines -->
+    <article class="project">
+      <figure class="shot"><img src="tanai.png" alt="TanAI mobile app screens built with React Native" onload="this.parentNode.classList.add('on')"></figure>
+      <h3>TanAI, AI-Powered Mobile Application</h3>
+      <ul class="tags"><li>React Native</li><li>Firebase</li><li>Agile</li></ul>
+      <dl>
+        <dt>Problem</dt><dd>A client needed a mobile app built to real requirements, not a class demo.</dd>
+        <dt>Built</dt><dd>A three-term senior capstone with a four-person Agile team. I gathered requirements through user interviews, wrote use cases and acceptance criteria, ran user acceptance testing, built UI features in React Native, and contributed to the Firebase backend.</dd>
+        <dt>Shows</dt><dd>Building with stakeholders, defining “done” clearly, and testing against real user needs.</dd>
+      </dl>
+    </article>
+
+  </div>
+</section>
+
+<!-- EDIT TEACHING AND COMMUNITY: the two cards below -->
+<section class="callout" aria-labelledby="community-h">
+  <h2 id="community-h">Teaching, Community, and Nonprofit Experience</h2>
+  <div class="entries">
+    <article class="entry">
+      <h3>Coding Instructor, Keiki Coders</h3>
+      <p class="meta">Honolulu, HI. Oct 2023 to Jan 2025 and summer 2025</p>
+      <p>Taught Python, JavaScript, and block-based coding to classes of 10 to 30 students at Keiki Coders, a mission-driven coding education organization. Wrote lesson plans and debugging walkthroughs for different learning levels, breaking complex problems into clear steps so beginners could build confidence with technology.</p>
+    </article>
+    <article class="entry">
+      <h3>Program Coordinator and After-School Club Leader, Common Grace</h3>
+      <p class="meta">Honolulu, HI (nonprofit). Jun 2021 to May 2024</p>
+      <p>Ran a weekly mentoring program at Niu Valley Middle School where Kaiser High School students mentored middle schoolers. Created each session’s games and schedule, trained the high-school mentors, and built relationships with mentors and mentees.</p>
+    </article>
+  </div>
+</section>
+
+<!-- EDIT EXPERIENCE: add, remove, or reword entries below -->
+<section id="experience" aria-labelledby="exp-h">
+  <h2 id="exp-h">Experience</h2>
+
+  <article class="job">
+    <h3>Junior Data Analyst Intern, Bosscat Home Services</h3>
+    <p class="meta">Honolulu, HI. Jan to Jun 2024</p>
+    <p>Wrote SQL queries to extract and transform data for reporting, created Tableau and Excel visualizations of trends and KPIs for stakeholders, validated data quality during a company database migration, wrote process documentation, and trained incoming interns.</p>
+  </article>
+  <article class="job">
+    <h3>Undergraduate Research Assistant, Data Science and Cybersecurity</h3>
+    <p class="meta">Oregon State University. Mar to Jun 2026</p>
+    <p>Wrote Python to clean, process, and analyze research data on cybersecurity risks and behaviors among college students, ran exploratory data analysis, and communicated findings to the research team.</p>
+  </article>
+  <article class="job">
+    <h3>Undergraduate Learning Assistant, Introduction to Databases</h3>
+    <p class="meta">Oregon State University. Jan to Mar 2026</p>
+    <p>Graded relational database, SQL, and data modeling projects, hosted weekly office hours, and taught concepts like normalization, ER diagrams, joins, and constraints.</p>
+  </article>
+
+  <div class="edu">
+    <h3>Education</h3>
+    <p>B.S. in Computer Science, Oregon State University Ecampus (expected May 2027), with a minor in Entrepreneurship and Innovation. Earlier computer science coursework at University of Hawaiʻi at Mānoa.</p>
+  </div>
+</section>
+
+<!-- EDIT SKILLS: add or remove items in each group -->
+<section id="skills" aria-labelledby="skills-h">
+  <h2 id="skills-h">Skills</h2>
+  <div class="cols">
+    <div><h3>Programming</h3><p>Python, JavaScript/TypeScript, Java, C, C++, HTML, React, Git, Linux</p></div>
+    <div><h3>Data tools</h3><p>SQL, Tableau, Excel</p></div>
+    <div><h3>Data skills</h3><p>Data cleaning and validation, exploratory data analysis, reporting, KPI tracking, ETL querying</p></div>
+    <div><h3>Strengths</h3><p>Clear communication, documentation, organization, quality assurance, teaching technical concepts to beginners, program coordination, working with community and nonprofit organizations</p></div>
+  </div>
+</section>
+
+<!-- EDIT PROFESSIONAL DEVELOPMENT: add badge links if you have public badge URLs -->
+<section id="development" aria-labelledby="dev-h">
+  <h2 id="dev-h">Professional Development</h2>
+  <div class="cols">
+    <div class="badge"><div class="seal" aria-hidden="true">CA</div><p><strong>Claude 101</strong><br>Claude Academy completion badge, Anthropic, Dec 2026</p></div>
+    <div class="badge"><div class="seal" aria-hidden="true">CA</div><p><strong>AI Fluency: Framework and Foundations</strong><br>Claude Academy completion badge, Anthropic, Dec 2026</p></div>
+  </div>
+</section>
+</main>
+
+<!-- EDIT FOOTER: contact line -->
+<footer id="contact">
+  <p>Let’s talk about your project: <a href="mailto:lnclement05@gmail.com">lnclement05@gmail.com</a> · <a href="https://www.linkedin.com/in/lindseyncrabbe/">LinkedIn</a> · <a href="https://github.com/lindseynclement">GitHub</a></p>
+</footer>
+</body>
+</html>
