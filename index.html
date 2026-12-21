@@ -82,7 +82,22 @@ header{padding-top:1.5rem;padding-bottom:4rem}
 .project{background:var(--card);border:1px solid var(--sage);border-radius:12px;padding:1.75rem;display:flex;flex-direction:column;overflow:hidden;transition:transform .2s ease,border-color .2s ease}
 .shot{display:none;margin:-1.75rem -1.75rem 1.4rem;aspect-ratio:16/10;border-radius:11px 11px 0 0;overflow:hidden;background:var(--sage)}
 .shot.on{display:block}
-.shot img{display:block;width:100%;height:100%;object-fit:cover}
+.shot img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .25s ease}
+.zoom{display:block;position:relative;width:100%;height:100%;padding:0;border:0;background:none;font:inherit;cursor:zoom-in}
+.zoom:hover img,.zoom:focus-visible img{transform:scale(1.04)}
+.zoom:focus-visible{outline:3px solid var(--brown);outline-offset:-3px}
+.eye{position:absolute;top:.65rem;right:.65rem;width:36px;height:36px;border-radius:50%;background:rgba(84,55,31,.78);color:var(--cream);display:flex;align-items:center;justify-content:center;pointer-events:none;transition:background .2s ease,transform .2s ease}
+.zoom:hover .eye,.zoom:focus-visible .eye{background:rgba(84,55,31,.95);transform:scale(1.1)}
+.zoom:focus-visible .eye{outline:2px solid var(--cream)}
+
+/* Lightbox */
+.lightbox{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:1rem;background:rgba(34,22,12,.88)}
+.lightbox[hidden]{display:none}
+.lb-img{display:block;width:auto;height:auto;max-width:calc(100vw - 2rem);max-height:calc(100vh - 2rem);max-height:calc(100dvh - 2rem);object-fit:contain;border-radius:12px;box-shadow:0 10px 40px rgba(0,0,0,.45)}
+.lb-close{position:absolute;top:.9rem;right:.9rem;width:44px;height:44px;border-radius:50%;border:2px solid var(--brown);background:var(--cream);color:var(--brown);display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer}
+.lb-close:hover{background:var(--card);border-color:var(--olive)}
+.lb-close:focus-visible{outline:3px solid var(--cream);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.shot img,.eye{transition:none}.zoom:hover img,.zoom:focus-visible img{transform:none}}
 .project:hover,.project:focus-within{transform:translateY(-3px);border-color:var(--olive)}
 .tags{display:flex;flex-wrap:wrap;gap:.4rem;padding:0;margin:0 0 1rem;list-style:none}
 .tags li{border:2px solid var(--olive);font-size:.9rem;font-weight:600;padding:.05rem .65rem;border-radius:4px}
@@ -177,8 +192,7 @@ footer p{margin:0}
 
     <!-- PROJECT 1: Home Services KPI Dashboard -->
     <article class="project">
-      <figure class="shot"><img src="dashboard.png" alt="Home Services KPI Dashboard showing job profitability metrics and charts" onload="this.parentNode.classList.add('on')"></figure>
-      <h3>Home Services KPI Dashboard</h3>
+      <figure class="shot"><button type="button" class="zoom" aria-label="View larger image of Home Services KPI Dashboard"><img src="dashboard.png" alt="Home Services KPI Dashboard showing job profitability metrics and charts" onload="this.closest('.shot').classList.add('on')"><span class="eye" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg></span></button></figure>      <h3>Home Services KPI Dashboard</h3>
       <ul class="tags"><li>SQL</li><li>Tableau</li><li>Data Cleaning</li></ul>
       <dl>
         <dt>Problem</dt><dd>A home-services business needed to see which jobs actually made money, but the underlying data was messy.</dd>
@@ -190,8 +204,7 @@ footer p{margin:0}
 
     <!-- PROJECT 2: Exam Study-Guide Website -->
     <article class="project">
-      <figure class="shot"><img src="study-guide.png" alt="Exam study-guide website with flashcards, matching games, and a problem lab" onload="this.parentNode.classList.add('on')"></figure>
-      <h3>Exam Study-Guide Website</h3>
+      <figure class="shot"><button type="button" class="zoom" aria-label="View larger image of Exam Study-Guide Website"><img src="study-guide.png" alt="Exam study-guide website with flashcards, matching games, and a problem lab" onload="this.closest('.shot').classList.add('on')"><span class="eye" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg></span></button></figure>      <h3>Exam Study-Guide Website</h3>
       <ul class="tags"><li>AI-Assisted Build</li><li>Web App</li></ul>
       <dl>
         <dt>Problem</dt><dd>I only had a few days to make sure I knew all of the content on my final exam, which did not provide any formulas.</dd>
@@ -200,10 +213,9 @@ footer p{margin:0}
       </dl>
     </article>
 
-    <!-- EDIT PROJECT 3: change title, tags, the Problem, Built, Shows lines, and the link -->
+    <!-- PROJECT 3: Car City Database -->
     <article class="project">
-      <figure class="shot"><img src="car-city.png" alt="Car City Database web app showing dealership inventory records" onload="this.parentNode.classList.add('on')"></figure>
-      <h3>Car City Database</h3>
+      <figure class="shot"><button type="button" class="zoom" aria-label="View larger image of Car City Database"><img src="car-city.png" alt="Car City Database web app showing dealership inventory records" onload="this.closest('.shot').classList.add('on')"><span class="eye" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg></span></button></figure>      <h3>Car City Database</h3>
       <ul class="tags"><li>Databases</li><li>Full-Stack Web App</li></ul>
       <dl>
         <dt>Problem</dt><dd>A car dealership needed a reliable way to manage vehicle inventory.</dd>
@@ -214,10 +226,9 @@ footer p{margin:0}
       <a class="view" href="https://github.com/lindseynclement/Car-City-Database">View project</a>
     </article>
 
-    <!-- EDIT PROJECT 4: change title, tags, and the Problem, Built, Shows lines -->
+    <!-- PROJECT 4: TanAI -->
     <article class="project">
-      <figure class="shot"><img src="tanai.png" alt="TanAI mobile app screens built with React Native" onload="this.parentNode.classList.add('on')"></figure>
-      <h3>TanAI, AI-Powered Mobile Application</h3>
+      <figure class="shot"><button type="button" class="zoom" aria-label="View larger image of TanAI"><img src="tanai.png" alt="TanAI mobile app screens built with React Native" onload="this.closest('.shot').classList.add('on')"><span class="eye" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg></span></button></figure>      <h3>TanAI, AI-Powered Mobile Application</h3>
       <ul class="tags"><li>React Native</li><li>Firebase</li><li>Agile</li></ul>
       <dl>
         <dt>Problem</dt><dd>A client needed a mobile app built to real requirements, not a class demo.</dd>
@@ -293,9 +304,49 @@ footer p{margin:0}
 </section>
 </main>
 
-<!-- EDIT FOOTER: contact line -->
+<!-- FOOTER -->
 <footer id="contact">
-  <p>Let’s talk about your project: <a href="mailto:lnclement05@gmail.com">lnclement05@gmail.com</a> · <a href="https://www.linkedin.com/in/lindseyncrabbe/">LinkedIn</a> · <a href="https://github.com/lindseynclement">GitHub</a></p>
+  <a href="mailto:lnclement05@gmail.com">lnclement05@gmail.com</a> · <a href="https://www.linkedin.com/in/lindseyncrabbe/">LinkedIn</a> · <a href="https://github.com/lindseynclement">GitHub</a>
 </footer>
+
+<!-- Image lightbox: opens when a project image is clicked. No editing needed. -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged project image" hidden>
+  <button type="button" class="lb-close" aria-label="Close image"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <img class="lb-img" alt="">
+</div>
+<script>
+(function(){
+  var box=document.getElementById('lightbox'),
+      big=box.querySelector('.lb-img'),
+      closeBtn=box.querySelector('.lb-close'),
+      opener=null;
+  function openBox(btn){
+    var img=btn.querySelector('img');
+    opener=btn;
+    big.src=img.currentSrc||img.src;
+    big.alt=img.alt;
+    box.hidden=false;
+    document.body.style.overflow='hidden';
+    closeBtn.focus();
+  }
+  function closeBox(){
+    if(box.hidden)return;
+    box.hidden=true;
+    big.removeAttribute('src');
+    document.body.style.overflow='';
+    if(opener)opener.focus();
+  }
+  document.querySelectorAll('.zoom').forEach(function(b){
+    b.addEventListener('click',function(){openBox(b);});
+  });
+  closeBtn.addEventListener('click',closeBox);
+  box.addEventListener('click',function(e){if(e.target===box)closeBox();});
+  document.addEventListener('keydown',function(e){
+    if(box.hidden)return;
+    if(e.key==='Escape'){closeBox();}
+    else if(e.key==='Tab'){e.preventDefault();closeBtn.focus();}
+  });
+})();
+</script>
 </body>
 </html>
