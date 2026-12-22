@@ -53,9 +53,9 @@ header{padding-top:1.5rem;padding-bottom:4rem}
 .intro{max-width:60ch}
 .cta{margin:1.6rem 0 1.2rem}
 .social{display:flex;gap:1.4rem;list-style:none;padding:0;margin:0;font-weight:600}
-.portrait{position:relative;margin:0;width:200px;aspect-ratio:4/5;background:var(--sage);border-radius:8px;overflow:hidden}
+.portrait{position:relative;margin:0;width:280px;aspect-ratio:4/5;background:var(--sage);border:8px solid #B2CAC8;border-radius:12px;overflow:hidden}
 .portrait .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:.8rem;font-family:var(--serif);font-weight:700;font-size:.95rem;line-height:1.3}
-.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top}
 
 /* Projects */
 .grid{display:grid;gap:1.75rem;grid-template-columns:repeat(2,1fr)}
@@ -120,6 +120,7 @@ footer p{margin:0}
   .hero{grid-template-columns:1fr}
   .portrait{width:180px}
   .nav ul{display:none}
+  .portrait{width:230px}
 }
 @media (max-width:700px){
   .grid,.entries,.cols{grid-template-columns:1fr}
@@ -273,7 +274,7 @@ footer p{margin:0}
   </div>
 </section>
 
-<!-- PROFESSIONAL DEVELOPMENT: add badge links if you have public badge URLs -->
+<!-- PROFESSIONAL DEVELOPMENT -->
 <section id="development" aria-labelledby="dev-h">
   <h2 id="dev-h">Professional Development</h2>
   <div class="cols">
